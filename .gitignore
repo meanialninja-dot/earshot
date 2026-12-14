@@ -1,0 +1,11 @@
+build/
+dist/
+release/
+*.o
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exe
+*.zip
+.vs/
