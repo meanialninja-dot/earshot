@@ -8,6 +8,9 @@
 #include "crash_guard.hpp"
 
 #include <windows.h>
+#ifdef _MSC_VER
+#include <intrin.h>
+#endif
 
 #include <atomic>
 #include <cstddef>
@@ -504,10 +507,18 @@ LONG WINAPI UnhandledExceptionFilterProc(EXCEPTION_POINTERS* exInfo) {
         detail = "std::terminate called without an active exception";
     }
 
+    #ifdef _MSC_VER
+    const void* callerAddr = _ReturnAddress();
+#else
     const void* callerAddr = __builtin_return_address(0);
+#endif
     HandleFatalCrash("C++ std::terminate", 0xE06D7363u, callerAddr, nullptr, detail);
     TerminateProcess(GetCurrentProcess(), 0xE06D7363u);
+    #ifdef _MSC_VER
+    __assume(0);
+#else
     __builtin_unreachable();
+#endif
 }
 
 }  // namespace
