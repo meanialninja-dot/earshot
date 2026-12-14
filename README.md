@@ -4,6 +4,8 @@ A lightweight, native Win32/WASAPI per-channel volume mixer and global gaming ke
 
 ## Features
 
+https://github.com/user-attachments/assets/f1ef6e8c-8715-4959-ae0f-c6f982f66563
+
 - **Per-Channel Volume Mixer:** Groups audio apps cleanly under each playback device (including multi-channel setups like SteelSeries Sonar) with per-channel master sliders, Mute toggles, Set Default buttons, and live peak meters.
 - **Compact Mixer Mode:** Click **Compact Mode** right on the mixer header (or from the system tray) to collapse Earshot into a slim, resizable pop-out volume mixer. Includes a **Pin** (Always on Top) toggle and 1-click **Full View** restore.
 - **Global Gaming Hotkeys:** Adjust your active game, Discord, microphone mute, playback device, or background app ducking without ever Alt-Tabbing.
