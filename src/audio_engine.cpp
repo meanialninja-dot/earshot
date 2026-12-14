@@ -8,6 +8,16 @@
 #include <audiopolicy.h>
 #include <functiondiscoverykeys_devpkey.h>
 #include <propsys.h>
+#ifdef _MSC_VER
+#define CLSID_MMDeviceEnumerator __uuidof(MMDeviceEnumerator)
+#define IID_IMMDeviceEnumerator __uuidof(IMMDeviceEnumerator)
+#define IID_IMMEndpoint __uuidof(IMMEndpoint)
+#define IID_IAudioEndpointVolume __uuidof(IAudioEndpointVolume)
+#define IID_IAudioMeterInformation __uuidof(IAudioMeterInformation)
+#define IID_IAudioSessionManager2 __uuidof(IAudioSessionManager2)
+#define IID_IAudioSessionControl2 __uuidof(IAudioSessionControl2)
+#define IID_ISimpleAudioVolume __uuidof(ISimpleAudioVolume)
+#endif
 #include <psapi.h>
 #include <tlhelp32.h>
 #include <unordered_set>
